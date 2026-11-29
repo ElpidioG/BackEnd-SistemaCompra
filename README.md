@@ -2,6 +2,8 @@
 
 The REST API behind **Buy&Go**, a purchasing system that runs from supplier to purchase order to accounting entry. It also sends those entries to a separate accounting service. This was a team project at Universidad APEC (2025). The React client lives in [BuyAndGo_Frontend](https://github.com/ElpidioG/BuyAndGo_Frontend).
 
+![Purchase orders in the Buy&Go client](docs/purchase-orders.png)
+
 **Stack:** C# · ASP.NET Core 8 Web API · Entity Framework Core · SQL Server (Azure SQL) · Swagger · GitHub Actions · Azure App Service
 
 ## What it does
